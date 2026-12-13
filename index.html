@@ -1,0 +1,18 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#030 Snake</title><link rel="stylesheet" href="style.css"></head><body>
+<header><svg width="56" height="56" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#2f9e44"/><path d="M10 44h24a8 8 0 0 0 0-16H26a8 8 0 0 1 0-16h18" fill="none" stroke="#d8f3dc" stroke-width="7" stroke-linecap="round"/><circle cx="50" cy="12" r="3" fill="#ffd43b"/></svg>
+<div><span class="tag">#030 · Intermediate</span><h1>SNAKE</h1><div>Arrow keys / WASD / swipe / pad. Eat, grow, level up.</div></div></header>
+<main>
+<div class="stats"><div>Score<b id="score">0</b></div><div>High<b id="high">0</b></div>
+<div>Level<b id="level">1</b></div><div>Length<b id="len">3</b></div></div>
+<canvas id="game" width="560" height="560" aria-label="Snake game board"></canvas>
+<p id="msg" role="alert">Press Start, then steer with arrow keys.</p>
+<div class="row"><button id="startBtn">Start</button><button id="pauseBtn" class="alt">Pause</button>
+<select id="speedSel" aria-label="Base speed"><option value="170">Slow</option><option value="130" selected>Normal</option><option value="95">Fast</option></select>
+<label style="align-self:center"><input type="checkbox" id="wrapChk"> Wrap walls</label></div>
+<div class="pad">
+<span class="sp"></span><button data-dir="up" aria-label="Up"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-2px"><path d="M12 5l8 12H4z" fill="currentColor"/></svg></button><span class="sp"></span>
+<button data-dir="left" aria-label="Left"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-2px"><path d="M5 12l12-8v16z" fill="currentColor"/></svg></button><button data-dir="down" aria-label="Down"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-2px"><path d="M12 19L4 7h16z" fill="currentColor"/></svg></button><button data-dir="right" aria-label="Right"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-2px"><path d="M19 12L7 4v16z" fill="currentColor"/></svg></button></div>
+<p>Every 5 foods = next level, faster snake. Hitting a wall or yourself ends the game (unless Wrap walls is on).</p>
+</main><footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
